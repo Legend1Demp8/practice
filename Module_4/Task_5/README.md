@@ -52,41 +52,53 @@
 Мигрируйте build configuration в репозиторий.
 
 ### Выполнение
+<img width="328" height="377" alt="image" src="https://github.com/user-attachments/assets/79d9796b-065b-4c5c-b225-2ddddcd09145" />
+<img width="793" height="461" alt="image" src="https://github.com/user-attachments/assets/ab98a856-721e-4bc0-a9e7-f7f99ebf4df4" />
 
 ## Задание 9
 Создайте отдельную ветку feature/add_reply в репозитории.
 
 ### Выполнение
+<img width="930" height="218" alt="image" src="https://github.com/user-attachments/assets/e85755eb-fe3f-4626-bf29-2df8744fbd58" />
 
 ## Задание 10
 Напишите новый метод для класса Welcomer: метод должен возвращать произвольную реплику, содержащую слово hunter.
 
 ### Выполнение
+<img width="792" height="318" alt="image" src="https://github.com/user-attachments/assets/93145c84-c10f-4b6f-895c-52cf344be0d5" />
 
 ## Задание 11
 Дополните тест для нового метода на поиск слова hunter в новой реплике.
 
 ### Выполнение
+<img width="783" height="294" alt="image" src="https://github.com/user-attachments/assets/ad6ebad0-48ed-4c5d-99e9-96d476fc0f55" />
+<img width="600" height="271" alt="image" src="https://github.com/user-attachments/assets/7c0a57f1-1f76-4bce-9728-8fa949134c0e" />
+
 
 ## Задание 12
 Сделайте push всех изменений в новую ветку репозитория.
 
 ### Выполнение
+Готово
 
 ## Задание 13
 Убедитесь, что сборка самостоятельно запустилась, тесты прошли успешно.
 
 ### Выполнение
+<img width="1001" height="363" alt="image" src="https://github.com/user-attachments/assets/4d741760-7d09-44e2-afc5-e5bf63d944cf" />
+<img width="884" height="449" alt="image" src="https://github.com/user-attachments/assets/b535c8bc-2e98-414a-9d15-6c8ecf7a75a1" />
 
 ## Задание 14
 Внесите изменения из произвольной ветки feature/add_reply в master через Merge.
 
 ### Выполнение
+<img width="933" height="727" alt="image" src="https://github.com/user-attachments/assets/b7143116-e194-4401-b71a-8880aab81c87" />
 
 ## Задание 15
 Убедитесь, что нет собранного артефакта в сборке по ветке master.
 
 ### Выполнение
+
 
 ## Задание 16
 Настройте конфигурацию так, чтобы она собирала .jar в артефакты сборки.
