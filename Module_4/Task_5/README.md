@@ -45,6 +45,8 @@
 Запустите сборку по master, убедитесь, что всё прошло успешно и артефакт появился в nexus.
 
 ### Выполнение
+<img width="1503" height="430" alt="image" src="https://github.com/user-attachments/assets/83316452-6186-422a-b696-32d55ebd7658" />
+<img width="800" height="538" alt="image" src="https://github.com/user-attachments/assets/e2e974b2-cddc-4d9f-9302-822497c44e0f" />
 
 ## Задание 8
 Мигрируйте build configuration в репозиторий.
