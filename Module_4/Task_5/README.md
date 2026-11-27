@@ -98,28 +98,37 @@
 Убедитесь, что нет собранного артефакта в сборке по ветке master.
 
 ### Выполнение
-
+Ошибка возникает из-за того, что репозиторий maven-releases в Nexus запрещает перезапись уже существующих версий артефактов (status code: 400, reason phrase: Repository does not allow updating assets: maven-releases).
+```
+ Failed to execute goal org.apache.maven.plugins:maven-deploy-plugin:3.1.2:deploy (default-deploy) on project plaindoll: Failed to deploy artifacts: Could not transfer artifact org.netology:plaindoll:pom:0.0.2 from/to nexus (http://51.250.43.29:8081/repository/maven-releases): status code: 400, reason phrase: Repository does not allow updating assets: maven-releases (400)
+```
 
 ## Задание 16
 Настройте конфигурацию так, чтобы она собирала .jar в артефакты сборки.
 
 ### Выполнение
+<img width="863" height="608" alt="image" src="https://github.com/user-attachments/assets/af9e1125-e5bb-4b4a-93c8-df25029d8e02" />
+<img width="735" height="751" alt="image" src="https://github.com/user-attachments/assets/2b0430f6-5254-47f0-bb39-aa464589ec66" />
 
 ## Задание 17
 Проведите повторную сборку мастера, убедитесь, что сбора прошла успешно и артефакты собраны.
 
 ### Выполнение
+<img width="1503" height="489" alt="image" src="https://github.com/user-attachments/assets/951d4a48-549a-467c-ab37-212420c3c132" />
+<img width="1193" height="531" alt="image" src="https://github.com/user-attachments/assets/7c3fe6e3-e882-44bc-be61-9622a651986b" />
 
 ## Задание 18
 Проверьте, что конфигурация в репозитории содержит все настройки конфигурации из teamcity.
 
 ### Выполнение
+<img width="1064" height="258" alt="image" src="https://github.com/user-attachments/assets/e7d4a996-8a14-4e7e-9102-dff4010ed05e" />
+<img width="1173" height="469" alt="image" src="https://github.com/user-attachments/assets/c9923077-0d00-4544-bedf-9532ab3d00f7" />
 
 ## Задание 19
 В ответе пришлите ссылку на репозиторий.
 
 ### Выполнение
-
+[github](https://github.com/Legend1Demp8/example-teamcity/tree/master)
 
 
 
