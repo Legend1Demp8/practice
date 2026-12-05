@@ -78,6 +78,15 @@ Pull-модель \
 
 ## Задание 7
 ### Решение
+<img width="1498" height="969" alt="image" src="https://github.com/user-attachments/assets/1f4e56ec-c401-4321-bde7-e1319672d0ed" />
+
+## Задание 8
+### Решение
+```
+SELECT mean("usage_system") AS "mean_usage_system" FROM "telegraf"."autogen"."cpu" WHERE time > :dashboardTime: AND time < :upperDashboardTime: AND "host"='telegraf-getting-started' GROUP BY time(:interval:) FILL(null)
+```
+<img width="1947" height="1034" alt="image" src="https://github.com/user-attachments/assets/b5e14ce8-dd12-4674-ae87-c0fe61664733" />
+
 
 
 
