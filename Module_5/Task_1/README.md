@@ -87,6 +87,10 @@ SELECT mean("usage_system") AS "mean_usage_system" FROM "telegraf"."autogen"."cp
 ```
 <img width="1947" height="1034" alt="image" src="https://github.com/user-attachments/assets/b5e14ce8-dd12-4674-ae87-c0fe61664733" />
 
+## Задание 9
+### Решение
+<img width="1949" height="1035" alt="image" src="https://github.com/user-attachments/assets/f4bfa152-a6c8-490c-9435-e7d6c607e486" />
+
 
 
 
