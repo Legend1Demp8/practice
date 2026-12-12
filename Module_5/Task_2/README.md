@@ -41,6 +41,7 @@ node_filesystem_avail_bytes{fstype!~"tmpfs|devtmpfs|fuse.lxcfs|squashfs|vfat|ove
 
 ### Создайте для каждой Dashboard подходящее правило alert — можно обратиться к первой лекции в блоке «Мониторинг».
 <img width="1500" height="736" alt="image" src="https://github.com/user-attachments/assets/262f46ee-d375-4b7b-9a9a-a55eabf1e0e0" />
+
 ### В качестве решения задания приведите скриншот вашей итоговой Dashboard.
 
 ### Запустил нагрузку
